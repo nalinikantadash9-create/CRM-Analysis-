@@ -197,10 +197,8 @@ The main business opportunities are to improve Inside Sales conversion, learn fr
 
 ## 15. Author Information
 
-**Project team (as credited in the supplied presentation):** Sunaina Balod, Venugopal Rao M, Deep Dadasaheb Kale, Madupu Sushmitha, and Nilima Gaikwad.
 
-**GitHub portfolio owner / README maintainer:** replace the placeholders below with your own verified profile details before publishing.
-
+**GitHub portfolio owner / README maintainer:** 
 - **Name:** `Nalinikanta Dash`
 - **Role:**  Data Analyst
 - **Technical skills:** Excel, Power Query, MySQL, SQL, Power BI, Tableau, data cleaning, EDA, KPI development, dashboarding, and data validation
@@ -208,7 +206,6 @@ The main business opportunities are to improve Inside Sales conversion, learn fr
 - **GitHub:** `https://github.com/nalinikantadash9-create`
 - **Contact email :** `nalinikantadash9@gmail.com`
 
----
 
 ## Repository Structure (suggested)
 
