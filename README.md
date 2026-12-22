@@ -193,3 +193,46 @@ These are descriptive findings from the supplied project materials. Explanations
 The project establishes an end-to-end CRM analytics workflow, from Salesforce exports and Power Query cleaning through MySQL modelling, SQL validation, and dashboard reporting in Power BI and Tableau. It provides a consistent view of lead conversion and opportunity performance, with documented treatment of missing values, duplicate relationships, and date anomalies.
 
 The main business opportunities are to improve Inside Sales conversion, learn from higher-performing lead sources and industries, accelerate early-stage opportunities, and reduce losses associated with non-response and duplicate records. SQL-based reconciliation strengthens confidence that the dashboard KPIs reflect the underlying data and stated business definitions.
+
+
+## 15. Author Information
+
+**Project team (as credited in the supplied presentation):** Sunaina Balod, Venugopal Rao M, Deep Dadasaheb Kale, Madupu Sushmitha, and Nilima Gaikwad.
+
+**GitHub portfolio owner / README maintainer:** replace the placeholders below with your own verified profile details before publishing.
+
+- **Name:** `Nalinikanta Dash`
+- **Role:**  Data Analyst
+- **Technical skills:** Excel, Power Query, MySQL, SQL, Power BI, Tableau, data cleaning, EDA, KPI development, dashboarding, and data validation
+- **LinkedIn:** `https://www.linkedin.com/in/nalinikantadash-740113188`
+- **GitHub:** `https://github.com/nalinikantadash9-create`
+- **Contact email :** `nalinikantadash9@gmail.com`
+
+---
+
+## Repository Structure (suggested)
+
+```text
+axon-sales-pipeline-analysis/
+├── README.md
+├── data/
+│   ├── raw/                 # Add source data only if permitted
+│   └── cleaned/             # Cleaned CSVs, if permitted
+├── sql/
+│   ├── 1.Creating Table (Database).sql
+│   ├── 2. Load Data.sql
+│   ├── 3.ETL Validation.sql
+│   ├── 4. KPI Queries.sql
+│   └── 5. QA Queries.sql
+├── dashboards/
+│   ├── lead-analytics/      # Power BI assets
+│   └── opportunity/         # Tableau assets
+├── presentation/
+│   └── CRM Presentation.pptx
+└── screenshots/
+    ├── lead-dashboard.png
+    ├── channel-region-quality.png
+    └── opportunity-dashboard.png
+```
+
+
